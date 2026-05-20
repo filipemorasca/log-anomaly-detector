@@ -1,0 +1,54 @@
+Mar 15 02:26:00 myhost sshd[1001]: Accepted password for ubuntu from 192.0.2.20 port 50001 ssh2
+Mar 15 02:44:00 myhost sshd[2000]: Failed password for root from 203.0.113.42 port 5000 ssh2
+Mar 15 02:44:05 myhost sshd[2001]: Failed password for root from 203.0.113.42 port 5001 ssh2
+Mar 15 02:44:10 myhost sshd[2002]: Failed password for root from 203.0.113.42 port 5002 ssh2
+Mar 15 02:44:15 myhost sshd[2003]: Failed password for root from 203.0.113.42 port 5003 ssh2
+Mar 15 02:44:20 myhost sshd[2004]: Failed password for root from 203.0.113.42 port 5004 ssh2
+Mar 15 02:44:25 myhost sshd[2005]: Failed password for root from 203.0.113.42 port 5005 ssh2
+Mar 15 02:44:30 myhost sshd[2006]: Failed password for root from 203.0.113.42 port 5006 ssh2
+Mar 15 02:44:35 myhost sshd[2007]: Failed password for root from 203.0.113.42 port 5007 ssh2
+Mar 15 02:44:40 myhost sshd[2008]: Failed password for root from 203.0.113.42 port 5008 ssh2
+Mar 15 02:44:45 myhost sshd[2009]: Failed password for root from 203.0.113.42 port 5009 ssh2
+Mar 15 02:44:50 myhost sshd[2010]: Failed password for root from 203.0.113.42 port 5010 ssh2
+Mar 15 02:44:55 myhost sshd[2011]: Failed password for root from 203.0.113.42 port 5011 ssh2
+Mar 15 02:45:00 myhost sshd[2012]: Failed password for root from 203.0.113.42 port 5012 ssh2
+Mar 15 02:45:05 myhost sshd[2013]: Failed password for root from 203.0.113.42 port 5013 ssh2
+Mar 15 02:45:10 myhost sshd[2014]: Failed password for root from 203.0.113.42 port 5014 ssh2
+Mar 15 02:45:15 myhost sshd[2015]: Failed password for root from 203.0.113.42 port 5015 ssh2
+Mar 15 02:45:20 myhost sshd[2016]: Failed password for root from 203.0.113.42 port 5016 ssh2
+Mar 15 02:45:25 myhost sshd[2017]: Failed password for root from 203.0.113.42 port 5017 ssh2
+Mar 15 02:45:30 myhost sshd[2018]: Failed password for root from 203.0.113.42 port 5018 ssh2
+Mar 15 02:45:35 myhost sshd[2019]: Failed password for root from 203.0.113.42 port 5019 ssh2
+Mar 15 02:45:40 myhost sshd[2020]: Failed password for root from 203.0.113.42 port 5020 ssh2
+Mar 15 02:45:45 myhost sshd[2021]: Failed password for root from 203.0.113.42 port 5021 ssh2
+Mar 15 02:45:50 myhost sshd[2022]: Failed password for root from 203.0.113.42 port 5022 ssh2
+Mar 15 02:45:55 myhost sshd[2023]: Failed password for root from 203.0.113.42 port 5023 ssh2
+Mar 15 02:46:00 myhost sshd[2024]: Failed password for root from 203.0.113.42 port 5024 ssh2
+Mar 15 03:11:00 myhost sshd[1000]: Accepted password for ubuntu from 192.0.2.10 port 50000 ssh2
+Mar 15 03:14:00 myhost sshd[3000]: Invalid user admin from 198.51.100.7 port 6000
+Mar 15 03:14:12 myhost sshd[3001]: Invalid user test from 198.51.100.7 port 6001
+Mar 15 03:14:24 myhost sshd[3002]: Invalid user git from 198.51.100.7 port 6002
+Mar 15 03:14:36 myhost sshd[3003]: Invalid user deploy from 198.51.100.7 port 6003
+Mar 15 03:14:48 myhost sshd[3004]: Invalid user oracle from 198.51.100.7 port 6004
+Mar 15 03:15:00 myhost sshd[3005]: Invalid user postgres from 198.51.100.7 port 6005
+Mar 15 03:15:12 myhost sshd[3006]: Invalid user mysql from 198.51.100.7 port 6006
+Mar 15 03:15:24 myhost sshd[3007]: Invalid user tomcat from 198.51.100.7 port 6007
+Mar 15 03:15:36 myhost sshd[3008]: Invalid user ubuntu from 198.51.100.7 port 6008
+Mar 15 03:15:48 myhost sshd[3009]: Invalid user ec2-user from 198.51.100.7 port 6009
+Mar 15 03:16:00 myhost sshd[3010]: Invalid user centos from 198.51.100.7 port 6010
+Mar 15 03:16:12 myhost sshd[3011]: Invalid user pi from 198.51.100.7 port 6011
+Mar 15 03:16:24 myhost sshd[3012]: Invalid user vagrant from 198.51.100.7 port 6012
+Mar 15 03:16:36 myhost sshd[3013]: Invalid user user from 198.51.100.7 port 6013
+Mar 15 03:16:48 myhost sshd[3014]: Invalid user guest from 198.51.100.7 port 6014
+Mar 15 04:08:00 myhost sshd[1004]: Accepted password for ubuntu from 192.0.2.10 port 50004 ssh2
+Mar 15 04:14:00 myhost sshd[4000]: Failed password for root from 203.0.113.99 port 7000 ssh2
+Mar 15 04:19:00 myhost sshd[1003]: Accepted password for ubuntu from 192.0.2.12 port 50003 ssh2
+Mar 15 04:22:00 myhost sshd[4001]: Failed password for root from 203.0.113.99 port 7001 ssh2
+Mar 15 04:30:00 myhost sshd[4002]: Failed password for root from 203.0.113.99 port 7002 ssh2
+Mar 15 04:34:00 myhost sshd[1002]: Accepted password for ubuntu from 192.0.2.11 port 50002 ssh2
+Mar 15 04:38:00 myhost sshd[4003]: Failed password for root from 203.0.113.99 port 7003 ssh2
+Mar 15 04:46:00 myhost sshd[4004]: Failed password for root from 203.0.113.99 port 7004 ssh2
+Mar 15 04:54:00 myhost sshd[4005]: Failed password for root from 203.0.113.99 port 7005 ssh2
+Mar 15 05:02:00 myhost sshd[4006]: Failed password for root from 203.0.113.99 port 7006 ssh2
+Mar 15 05:10:00 myhost sshd[4007]: Failed password for root from 203.0.113.99 port 7007 ssh2
+Mar 15 06:14:00 myhost sshd[5500]: Accepted password for filipe from 192.0.2.30 port 50999 ssh2
